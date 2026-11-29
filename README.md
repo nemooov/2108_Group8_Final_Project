@@ -1,18 +1,18 @@
-# 2108_Group8_Final_Project
-# Study Planner – Task Management System
+# 1. Project Title
+Study Planner – Task Management System
 
-## Project Description
+## 2. Project Description
 
 A Java-based console application designed to help students organize academic tasks, manage deadlines, prioritize schoolwork, and monitor their progress. It provides a centralized platform for managing assignments, examinations, projects, and class schedules through a simple command-line interface (CLI).
 The application features a dashboard, task management, task filtering, calendar and schedule management, and local file storage. It also demonstrates the practical application of Object-Oriented Programming (OOP) concepts in developing an academic productivity tool.
 
-## Problem Being Addressed
+## 3. Problem Being Addressed
 
 Students often struggle to manage multiple academic responsibilities, overlapping deadlines, and different task priorities. Without an organized planning system, they may overlook important activities or have difficulty tracking their progress.
 
 Study Planner – Task Management System addresses these challenges by providing a lightweight, offline application that allows users to organize academic tasks, monitor deadlines, and manage their schedules in one place. It aims to promote better time management, organization, and productivity.
 
-## Project Objectives
+## 4. Project Objectives
 
 General Objective
 To develop a Java-based application that helps students organize academic tasks, manage deadlines, and track their progress.
@@ -28,7 +28,7 @@ Specific Objective
 - Apply appropriate Java and Object-Oriented Programming concepts.
 
 
-## Target Users
+## 5. Target Users
 
 | Target Users | Purpose |
 | --- | --- |
@@ -37,7 +37,7 @@ Specific Objective
 | Teachers and Professors | Organize teaching-related tasks, deadlines, and academic responsibilities. |
 
 
-## Main Features
+## 6. Main Features
 
 | Feature | Description |
 | --- | --- |
@@ -49,7 +49,7 @@ Specific Objective
 | Data Saving and Loading | Stores tasks in `tasks.txt` and schedules in `calendar.txt` for retrieval when the application is reopened. |
 | Input Validation and Error Handling | Handles invalid menu selections, task IDs, and file-related errors to help prevent unexpected program termination. |
 
-## Technologies Used
+## 7. Technologies Used
 
 | Technology | Purpose |
 | --- | --- |
@@ -61,7 +61,7 @@ Specific Objective
 | Command-Line Interface (CLI) | Provides a text-based interface with formatted menus and progress indicators. |
 | Git and GitHub | Supports version control, collaboration, and project documentation. |
 
-## Team Members and Roles
+## 8. Team Members and Roles
 
 **Team Name:** Quadraplets  
 **Team Number:** Group 8  
@@ -75,7 +75,7 @@ Specific Objective
 | Villegas, Nemesio P. | Programming Lead | Coordinates the implementation of Java classes, methods, and OOP features. |
 
 
-## OOP Concepts Demonstrated
+## 9. OOP Concepts Demonstrated
 
 | Concept | Application in the System |
 | --- | --- |
@@ -88,7 +88,7 @@ Specific Objective
 | Exception Handling | Uses `try-catch` blocks to handle invalid input and file-related errors. |
 | Arrays and Data Handling | Uses dynamic lists to store, retrieve, filter, and update task and schedule records. |
 
-## Instructions for Running the Program
+## 10. Instructions for Running the Program
 
 ### Prerequisites
 
@@ -130,7 +130,7 @@ java studyplanner.Main
 - Open the calendar to manage class schedules and view deadlines.
 - Exit the application using the available menu option.
 
-## Sample Screenshots
+## 11. Sample Screenshots
 
 <!-- Insert the actual application screenshots below before final submission. -->
 
@@ -151,7 +151,7 @@ java studyplanner.Main
 *Insert calendar screenshot here.*
 
 
-## Known Limitations
+## 12. Known Limitations
 
 - **Console-Based Interface:** The application does not provide a graphical user interface (GUI) or web-based frontend.
 - **Local Data Persistence:** Data is stored in local text files instead of an external database or cloud server.
@@ -159,7 +159,7 @@ java studyplanner.Main
 - **No Automated Notifications:** The application does not send push notifications, SMS, or email reminders. Task urgency is displayed within the console.
 
 
-## Future Improvements
+## 13. Future Improvements
 
 - Develop a graphical user interface using Java Swing or JavaFX.
 - Integrate a database such as SQLite or MySQL for structured data storage.
@@ -168,7 +168,7 @@ java studyplanner.Main
 - Introduce cloud synchronization for accessing tasks across multiple devices.
 
 
-## Project Contributors
+## 14. Project Contributors
 
 | Name | GitHub Profile |
 | --- | --- |
