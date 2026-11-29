@@ -137,7 +137,8 @@ java studyplanner.Main
 
 ### Dashboard View
 
-*Insert dashboard screenshot here.*
+*Main menu showing task stats, urgent tasks, and today's classes.*
+![Dashboard](screenshots/dashboard.jpg)
 
 ### To-Do List and Task Management
 
