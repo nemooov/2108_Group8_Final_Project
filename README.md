@@ -154,7 +154,8 @@ java studyplanner.Main
 
 *Delete a Task*
 
-![Uploading 16ada063-1828-4731-a1f0-3e3c77891d38.jpg…]()
+<img width="536" height="673" alt="09692029-1131-429d-899f-9564a35f9232" src="https://github.com/user-attachments/assets/a0b96660-b48c-49d1-8b8e-64ba142cc735" />
+
 
 ### Task Filtering
 
