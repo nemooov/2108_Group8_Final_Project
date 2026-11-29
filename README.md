@@ -138,18 +138,22 @@ java studyplanner.Main
 ### Dashboard View
 
 *Main menu showing task stats.*
+
 <img width="617" height="303" alt="00d61a06-cc2f-438b-a53a-77bc5a186347" src="https://github.com/user-attachments/assets/48c19566-69cc-4552-826d-9c4e28f984f8" />
 
 
 ### To-Do List and Task Management
 
 *Add a Task*
+
 <img width="583" height="328" alt="ed4299c8-4efd-45ff-a674-059b68d77209" src="https://github.com/user-attachments/assets/6fdcd931-af8e-4b91-9d00-a62904fdab31" />
 
 *Mark as Done*
+
 <img width="592" height="606" alt="16ada063-1828-4731-a1f0-3e3c77891d38" src="https://github.com/user-attachments/assets/ffc6fbee-62c2-4aea-9642-f32e1bdf5ea3" />
 
 *Delete a Task*
+
 ![Uploading 16ada063-1828-4731-a1f0-3e3c77891d38.jpg…]()
 
 ### Task Filtering
@@ -161,12 +165,15 @@ java studyplanner.Main
 ### Calendar and Schedule Management
 
 *Empty Schedule View*
+
 <img width="611" height="346" alt="0e532ad5-6c1e-4c40-b753-f5b691c61812" src="https://github.com/user-attachments/assets/1141583c-6203-4e32-aa08-af769a20a1ee" />
 
 *Add a Schedule*
+
 <img width="486" height="657" alt="7ced26d4-eacf-4419-9de7-45c051bc8975" src="https://github.com/user-attachments/assets/d77479ed-c901-4c03-92a5-56dd3447a75f" />
 
 *Delete a Schedule*
+
 <img width="477" height="636" alt="0c6e56fe-0c1b-488c-bbf7-e7a5c50a916c" src="https://github.com/user-attachments/assets/076b5732-44ec-4ce1-be61-a114a0a9aad5" />
 
 
