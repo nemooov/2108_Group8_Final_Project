@@ -9,6 +9,6 @@ public class Project extends Task {
 
     @Override
     public String getTaskType() {
-        return "Assignment";
+        return "Project";
     }
 }
