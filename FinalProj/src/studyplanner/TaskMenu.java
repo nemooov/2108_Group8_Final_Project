@@ -117,7 +117,7 @@ public class TaskMenu {
             for (Task t : tasks) {
                 String tag = TerminalUI.deadlineTag(t.getDaysLeft());
                 
-                String line1 = "ID: " + t.getId() + " | [" + t.getStatus() + "] " + t.getTitle();
+                String line1 = "ID: " + t.getId() + " | [" + t.getTaskType() + "] " + t.getTitle();
                 String line2 = "Course Code: " + t.getSubject() + " | Due: " + t.getDeadline();
                 String line3 = "Priority: " + t.getPriority() + " | Status: " + t.getStatus() + " " + tag;
 
