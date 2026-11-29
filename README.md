@@ -160,8 +160,6 @@ java studyplanner.Main
 ### Task Filtering
 
 <img width="542" height="582" alt="cd3c2204-292e-4bca-9fb5-bed887ca2e47" src="https://github.com/user-attachments/assets/71241cb4-6151-45d4-ae14-4e947a6c67d2" />
-<img width="542" height="582" alt="cd3c2204-292e-4bca-9fb5-bed887ca2e47" src="https://github.com/user-attachments/assets/7ab25481-2749-4763-a3a5-1946b22e8924" />
-
 
 ### Calendar and Schedule Management
 
