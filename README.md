@@ -4,6 +4,7 @@ Study Planner – Task Management System
 ## 2. Project Description
 
 A Java-based console application designed to help students organize academic tasks, manage deadlines, prioritize schoolwork, and monitor their progress. It provides a centralized platform for managing assignments, examinations, projects, and class schedules through a simple command-line interface (CLI).
+
 The application features a dashboard, task management, task filtering, calendar and schedule management, and local file storage. It also demonstrates the practical application of Object-Oriented Programming (OOP) concepts in developing an academic productivity tool.
 
 ## 3. Problem Being Addressed
