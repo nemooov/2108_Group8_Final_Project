@@ -85,7 +85,7 @@ public class TaskMenu {
         ManageTask.addTask(newTask);
         FileManager.saveTasks(ManageTask.getAllTasks()); 
         
-        System.out.println("\n✅ Success! " + newTask.getTaskType() + " added.");
+        System.out.println("\nSuccess! " + newTask.getTaskType() + " added.");
         System.out.print("Press ENTER to continue...");
         scanner.nextLine(); 
     }
@@ -96,9 +96,9 @@ public class TaskMenu {
             int id = Integer.parseInt(scanner.nextLine());
             ManageTask.markTaskAsDone(id);
             FileManager.saveTasks(ManageTask.getAllTasks()); 
-            System.out.println("✅ Task updated!");
+            System.out.println("Task updated!");
         } catch (NumberFormatException e) {
-            System.out.println("❌ Invalid ID.");
+            System.out.println("Invalid ID.");
         }
         System.out.print("Press ENTER to continue...");
         scanner.nextLine();
