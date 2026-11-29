@@ -3,86 +3,181 @@
 
 ## Project Description
 
-A Java-based task management component designed to organize and manage tasks in a Study Planner application. It allows users to add tasks, view all available tasks, delete specific tasks, mark tasks as completed, and generate unique task IDs.
+A Java-based console application designed to help students organize academic tasks, manage deadlines, prioritize schoolwork, and monitor their progress. It provides a centralized platform for managing assignments, examinations, projects, and class schedules through a simple command-line interface (CLI).
+The application features a dashboard, task management, task filtering, calendar and schedule management, and local file storage. It also demonstrates the practical application of Object-Oriented Programming (OOP) concepts in developing an academic productivity tool.
 
 ## Problem Being Addressed
 
-Managing academic tasks manually can make it difficult for students to organize their responsibilities and monitor their progress. Without a proper task management system, keeping track of completed and unfinished tasks may become confusing and disorganized.
+Students often struggle to manage multiple academic responsibilities, overlapping deadlines, and different task priorities. Without an organized planning system, they may overlook important activities or have difficulty tracking their progress.
+
+Study Planner – Task Management System addresses these challenges by providing a lightweight, offline application that allows users to organize academic tasks, monitor deadlines, and manage their schedules in one place. It aims to promote better time management, organization, and productivity.
 
 ## Project Objectives
 
-- Provide a method for adding tasks to the task list.
-- Display all available tasks.
-- Allow users to delete tasks using their unique IDs.
-- Enable users to mark tasks as completed.
-- Generate unique identification numbers for each task.
+General Objective
+To develop a Java-based application that helps students organize academic tasks, manage deadlines, and track their progress.
+
+Specific Objective
+- Add and manage academic tasks.
+- Set task deadlines and priority levels.
+- View and filter pending and completed tasks.
+- Mark tasks as completed or delete them.
+- Display task statistics and completion progress through a dashboard.
+- Manage class schedules and upcoming academic deadlines.
+- Save and load task and schedule data using local files.
+- Apply appropriate Java and Object-Oriented Programming concepts.
+
 
 ## Target Users
 
-Students who need a system for organizing and managing their academic tasks and monitoring their task completion status.
+| Target Users | Purpose |
+| --- | --- |
+| College Students | Manage assignments, examinations, projects, class schedules, and deadlines. |
+| Senior High School Students | Organize schoolwork, set priorities, and track academic progress. |
+| Teachers and Professors | Organize teaching-related tasks, deadlines, and academic responsibilities. |
+
 
 ## Main Features
 
-Task Addition; Task Listing; Task Deletion; Task Completion Status; Automatic Task ID Generation.
+| Feature | Description |
+| --- | --- |
+| Dashboard | Displays pending, overdue, and completed tasks, a progress bar, priority tasks, today's schedule, and navigation options. |
+| To-Do List and Task Management | Allows users to add, view, complete, and delete tasks with a course code, task type, deadline, and priority. |
+| Dynamic Deadline Tagging | Identifies task urgency using tags such as `[OVERDUE]`, `[TODAY]`, `[SOON]`, and `[UPCOMING]`. |
+| Task Filtering | Filters tasks by priority (High, Medium, or Low) or status (Pending or Done). |
+| Calendar and Schedule Management | Allows users to manage class schedules by day, time, and subject, and view today's classes and upcoming deadlines. |
+| Data Saving and Loading | Stores tasks in `tasks.txt` and schedules in `calendar.txt` for retrieval when the application is reopened. |
+| Input Validation and Error Handling | Handles invalid menu selections, task IDs, and file-related errors to help prevent unexpected program termination. |
 
 ## Technologies Used
 
-Java, Java Collections Framework (`ArrayList` and `List`), Lambda Expressions, and Object-Oriented Programming (OOP).
+| Technology | Purpose |
+| --- | --- |
+| Java (JDK 8 or higher) | Primary programming language. |
+| Object-Oriented Programming (OOP) | Organizes the application into reusable and maintainable classes. |
+| Java Collections (List) | Stores and manages task records dynamically. |
+| Java Date and Time API | Processes deadlines and determines task urgency. |
+| Java I/O (BufferedReader and PrintWriter) | Handles local file saving and loading. |
+| Command-Line Interface (CLI) | Provides a text-based interface with formatted menus and progress indicators. |
+| Git and GitHub | Supports version control, collaboration, and project documentation. |
 
 ## Team Members and Roles
 
-- Aurelio, Anika Ava K. - Team Leader
-- Catral, Ian Dave G. - System/Design Lead
-- Hernandez, Denise Charelle D. - Documentation
-- Villegas, Nemesio P. - Lead Programmer
+**Team Name:** Quadraplets  
+**Team Number:** Group 8  
+**Section:** BSIT-2108
+
+| Team Member | Role | Responsibilities |
+| --- | --- | --- |
+| Aurelio, Anika Ava K. | Project Leader | Coordinates tasks, monitors deadlines, communicates with the instructor, and facilitates team meetings. |
+| Catral, Ian Dave G. | System Designer | Develops system requirements, class designs, UML diagrams, and the overall application structure. |
+| Hernandez, Denise Charelle D. | Documentation and Testing | Maintains the README, testing documentation, and screenshots, and assists in checking application functionality. |
+| Villegas, Nemesio P. | Programming Lead | Coordinates the implementation of Java classes, methods, and OOP features. |
+
 
 ## OOP Concepts Demonstrated
 
-- **Classes and Objects:** The `ManageTask` class works with `Task` objects to manage individual tasks.
-- **Encapsulation:** Uses private static variables to manage the task collection and ID counter.
-- **Static Methods and Variables:** Allows task management operations and ID generation to be accessed through the class without creating an instance of `ManageTask`.
-- **Java Collections:** Uses `ArrayList` and `List` to store and manage multiple tasks.
-- **Lambda Expressions:** Uses `removeIf()` to identify and remove tasks based on their IDs.
-- **Iteration:** Uses an enhanced for-loop to search for a task and update its completion status.
+| Concept | Application in the System |
+| --- | --- |
+| Classes and Objects | Separate classes represent tasks, schedules, menus, dashboards, and file management. Objects represent individual records and system components. |
+| Methods | Methods perform operations such as adding tasks, calculating days remaining, marking tasks as completed, deleting tasks, and saving or loading data. |
+| Encapsulation | Private attributes in classes such as `Task` and `CalendarItem` are accessed through controlled methods, including getters and status setters. |
+| Inheritance | The abstract `Task` class serves as a parent class for specialized task types such as `Exam`, `Assignment`, and `Project`. |
+| Polymorphism | Task subclasses override `getTaskType()` to provide their respective task types while being managed through the common `Task` type. |
+| Abstraction | The abstract `Task` class and management classes such as `ManageTask` and `ManageCalendar` separate internal implementation details from the user interface. |
+| Exception Handling | Uses `try-catch` blocks to handle invalid input and file-related errors. |
+| Arrays and Data Handling | Uses dynamic lists to store, retrieve, filter, and update task and schedule records. |
 
-## How to Run
+## Instructions for Running the Program
 
-The `ManageTask.java` file is part of the `studyplanner` package and depends on the `Task` class.
+### Prerequisites
 
-To compile and run the complete application, the other required Java files and the main program must also be included.
+- Java Development Kit (JDK 8 or higher)
+- Command Prompt, PowerShell, or another terminal
+- Git (optional, for cloning the repository)
 
-The exact compilation and execution commands depend on the complete project structure.
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/nemooov/2108_Group8_Final_Project.git
+```
+
+Alternatively, download the repository as a ZIP file and extract it.
+
+### Step 2: Navigate to the Source Folder
+
+```bash
+cd 2108_Group8_Final_Project/src
+```
+
+### Step 3: Compile the Java Files
+
+```bash
+javac studyplanner/*.java
+```
+
+### Step 4: Run the Application
+
+```bash
+java studyplanner.Main
+```
+
+### Step 5: Use the Application
+
+- View task statistics and today's schedule on the dashboard.
+- Open the To-Do List to add, view, complete, or delete tasks.
+- Filter tasks according to priority or completion status.
+- Open the calendar to manage class schedules and view deadlines.
+- Exit the application using the available menu option.
 
 ## Sample Screenshots
 
-### 1. Task Management Menu
+<!-- Insert the actual application screenshots below before final submission. -->
 
-### 2. Adding a Task
+### Dashboard View
 
-### 3. Displaying All Tasks
+*Insert dashboard screenshot here.*
 
-### 4. Deleting a Task
+### To-Do List and Task Management
 
-### 5. Marking a Task as Completed
+*Insert task management screenshot here.*
 
-### 6. Task List and Status
+### Task Filtering
+
+*Insert task filtering screenshot here.*
+
+### Calendar and Schedule Management
+
+*Insert calendar screenshot here.*
+
 
 ## Known Limitations
 
-- The provided `ManageTask.java` file only contains task management operations.
-- Task details and their structure depend on the separate `Task` class.
-- The task collection is stored in memory using an `ArrayList`.
-- No file-saving or database functionality is implemented in the provided class.
-- No graphical user interface is included in the provided code.
+- **Console-Based Interface:** The application does not provide a graphical user interface (GUI) or web-based frontend.
+- **Local Data Persistence:** Data is stored in local text files instead of an external database or cloud server.
+- **Single-User Environment:** The application supports one local user session at a time and does not provide user authentication, role management, or cloud synchronization.
+- **No Automated Notifications:** The application does not send push notifications, SMS, or email reminders. Task urgency is displayed within the console.
+
 
 ## Future Improvements
 
-- **Task Persistence:** Implement file handling or database storage to preserve task records.
-- **Task Prioritization:** Add priority levels to help users organize important academic responsibilities.
-- **Due Date Management:** Include deadlines for individual tasks.
-- **Task Categories:** Organize tasks according to subjects or academic activities.
-- **Graphical User Interface (GUI):** Develop a more user-friendly interface for managing tasks.
-- **Task Search and Filtering:** Allow users to search and filter tasks according to their status or other details.
+- Develop a graphical user interface using Java Swing or JavaFX.
+- Integrate a database such as SQLite or MySQL for structured data storage.
+- Implement user authentication and separate personal task lists.
+- Add automated deadline reminders and notifications.
+- Introduce cloud synchronization for accessing tasks across multiple devices.
 
-## Documentation
+
+## Project Contributors
+
+| Name | GitHub Profile |
+| --- | --- |
+| Aurelio, Anika Ava K. | [anikaavaa](https://github.com/anikaavaa) |
+| Catral, Ian Dave G. | [yanyaaannnn](https://github.com/yanyaaannnn) |
+| Hernandez, Denise Charelle D. | [denise012](https://github.com/denise012) |
+| Villegas, Nemesio P. | [nemooov](https://github.com/nemooov) |
+
+---
+
+Developed by **Group 8 – Quadraplets** in partial fulfillment of the requirements for **OOP 101 – Object-Oriented Programming**.
 
